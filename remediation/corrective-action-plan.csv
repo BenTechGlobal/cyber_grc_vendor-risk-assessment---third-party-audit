@@ -1,0 +1,4 @@
+Action ID,Finding Reference,Corrective Action Description,Priority,Responsible Owner,Target Date,Required Evidence for Closure,Target Residual Risk
+CAP-01,FIND-01,Enable mandatory MFA enforcement policy globally for all user roles.,High,PaySwift IT Security Lead,15-Nov-2026,Admin console configuration screenshot showing 100% MFA enforcement.,Low
+CAP-02,FIND-02,Update Incident Response Plan with 48-hour client notification SLA.,Moderate,PaySwift Compliance Officer,30-Nov-2026,Revised IRP document version showing updated clause.,Low
+CAP-03,FIND-03,Implement mandatory background screening for all contract personnel.,Moderate,PaySwift HR Manager,15-Dec-2026,Updated HR onboarding checklist and sample background check policy.,Low
